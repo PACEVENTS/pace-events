@@ -410,7 +410,7 @@
           "role": "AIM participant / Youth Advocate, Sierra Leone, Moderator"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d2-04",
@@ -507,7 +507,7 @@
           "role": "Permanent Secretary, MIGEPROF, Rwanda, Closing remarks"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d2-07",
@@ -554,7 +554,7 @@
           "role": "Lead Expert  AU -EU Youth Lab"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d2-08",
@@ -577,7 +577,7 @@
           "role": "Minister in charge of Youth, Republic of Congo"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d2-09",
@@ -710,7 +710,7 @@
           "role": "Carpentry entrepreneur"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d2-13",
@@ -976,7 +976,7 @@
           "role": "CEO, MTN Rwanda"
         }
       ],
-      "transcript": false
+      "transcript": true
     },
     {
       "id": "d3-06",
@@ -1083,7 +1083,63 @@
       "kind": "Plenary",
       "closed": false,
       "speakers": [],
-      "transcript": false
+      "transcript": true
+    },
+    {
+      "id": "d2-15",
+      "day": "2026-11-26",
+      "start": "14:30",
+      "end": "16:00",
+      "sort": "14:3015",
+      "timeLabel": null,
+      "room": "AD10",
+      "title": "SafeTag Africa Hack Lab 2026: Final Pitch",
+      "kind": "Pitch event · AU Innovation Lab, AUC Egumeni Hub",
+      "closed": false,
+      "speakers": [],
+      "transcript": true
+    },
+    {
+      "id": "d2-16",
+      "day": "2026-11-26",
+      "start": "16:00",
+      "end": "17:30",
+      "sort": "16:0016",
+      "timeLabel": null,
+      "room": "AD10",
+      "title": "Meta Masterclass: Building Your Presence and Staying Safe Online",
+      "kind": "Masterclass · Meta, AUC Egumeni Hub",
+      "closed": false,
+      "speakers": [],
+      "transcript": true
+    },
+    {
+      "id": "d3-09",
+      "day": "2026-11-27",
+      "start": "11:30",
+      "end": "12:15",
+      "sort": "11:3009",
+      "timeLabel": null,
+      "room": "AD10",
+      "title": "Innovation Spotlight: Knowledge Sharing",
+      "kind": "AUC Egumeni Hub",
+      "closed": false,
+      "speakers": [],
+      "transcript": true
+    },
+    {
+      "id": "d3-10",
+      "day": "2026-11-27",
+      "start": "12:15",
+      "end": "13:00",
+      "sort": "12:1510",
+      "timeLabel": null,
+      "room": "AD10",
+      "title": "CARMMA Plus: NextGen",
+      "kind": "AUC Egumeni Hub",
+      "closed": false,
+      "speakers": [],
+      "transcript": true
     }
   ]
 }
