@@ -8,5 +8,15 @@
   "logo": "assets/yca-2026-logo.png",
   "accent": "#ED592A",
   "ink": "#035E4D",
-  "driveTranscriptFolder": "1Df1TXRWkAEqBqKbOhllHPNAujToYBcL0"
+  "driveTranscriptFolder": "1Df1TXRWkAEqBqKbOhllHPNAujToYBcL0",
+  "downloads": [
+    {
+      "label": "Word",
+      "href": "data/youthconnekt-africa-2026-8pcb6efi/downloads/YouthConnekt-Africa-Summit-2026-All-Session-Transcripts.docx"
+    },
+    {
+      "label": "PDF",
+      "href": "data/youthconnekt-africa-2026-8pcb6efi/downloads/YouthConnekt-Africa-Summit-2026-All-Session-Transcripts.pdf"
+    }
+  ]
 }
