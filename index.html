@@ -380,7 +380,7 @@ footer a{color:var(--grey);text-decoration:none}
     const days = (prog.days||[]).length;
     const wm = ev.logo ? `<img src="${esc(ev.logo)}" alt="${esc(ev.name)}" style="max-width:340px;width:100%;display:block;margin-bottom:18px">` : '';
     const secs = [
-      ['highlights','Highlights'],['videos','Session videos'],['podcasts','Podcasts'],['magazine','Magazine'],['photos','Photos'],['programme','Programme & transcripts']
+      ['podcasts','Podcasts'],['magazine','Magazine'],['videos','Event sessions'],['highlights','Highlights'],['photos','Photos'],['programme','Programme & transcripts']
     ];
     const vidByDay = (prog.days||[]).map((d,i)=>({d, i, items:M.sessionVideos.map((m,j)=>({m,j})).filter(x=>x.m.day===d.date)})).filter(g=>g.items.length);
 
@@ -397,7 +397,7 @@ footer a{color:var(--grey);text-decoration:none}
             ${ev.delegates?`<div><b>${esc(ev.delegates)}</b><span>Delegates</span></div>`:''}
             ${ev.venue?`<div><b>${esc(ev.venue.split(',')[0])}</b><span>${esc((ev.venue.split(',')[1]||'').trim()||'Venue')}</span></div>`:''}
           </div>
-          <div class="h-ctas"><a class="h-btn" href="#" data-jump="highlights">${IC.play} Watch &amp; listen</a><button class="h-btn ghost" id="shareBtn">Share · QR code</button></div>
+          <div class="h-ctas"><a class="h-btn" href="#" data-jump="podcasts">${IC.play} Listen &amp; watch</a><button class="h-btn ghost" id="shareBtn">Share · QR code</button></div>
         </div>
         <button class="h-feature" ${feat?`data-play="feat:0"`:'data-jump="highlights"'} style="background-image:url('${esc(feat ? thumbOf(feat,1280) : (ev.heroImage||''))}')">
           ${feat?`<span class="play">${IC.play}</span>`:''}
@@ -407,17 +407,17 @@ footer a{color:var(--grey);text-decoration:none}
       ${ev.band?`<div class="h-band" style="background-image:url('${esc(ev.band)}')"></div>`:''}
       <nav class="h-nav"><div class="wrap">${secs.map(([id,t])=>`<a href="#" data-jump="${id}">${esc(t)}</a>`).join('')}</div></nav>
       <div class="wrap">
-        <section class="h-sec" id="sec-highlights"><div class="h-sec-h"><div><div class="k">Watch</div><h2>Highlights</h2></div><span class="n">${M.highlights.length||''}</span></div>
-          ${M.highlights.length ? `<div class="h-grid">${M.highlights.map((m,i)=>vCard(m,i,'highlights')).join('')}</div>` : soon(IC.vid,'Highlight films are coming','Daily recaps and the official GLC 2027 highlight film will be published here during and after the convention.')}
-        </section>
-        <section class="h-sec" id="sec-videos"><div class="h-sec-h"><div><div class="k">Watch in full</div><h2>Session videos</h2></div><span class="n">${M.sessionVideos.length||''}</span></div>
-          ${vidByDay.length ? vidByDay.map(g=>`<div class="day-h" style="margin:8px 0 12px"><h2>${esc(g.d.label||('Day '+(g.i+1)))}</h2><span class="date">${esc(fmtDate(g.d.date))}</span></div><div class="h-grid" style="margin-bottom:26px">${g.items.map(x=>vCard(x.m,x.j,'sessionVideos')).join('')}</div>`).join('') : soon(IC.vid,'Full session recordings','Every plenary and breakout will be recorded and posted here, organised by day.')}
-        </section>
         <section class="h-sec" id="sec-podcasts"><div class="h-sec-h"><div><div class="k">Listen</div><h2>Podcasts</h2></div><span class="n">${M.podcasts.length?M.podcasts.length+' episodes':''}</span></div>
           ${M.podcasts.length ? M.podcasts.map((p,i)=>`<div class="ep"><div class="no">${String(i+1).padStart(2,'0')}</div><div><h3>${esc(p.title)}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}${p.duration?`<p>${esc(p.duration)}</p>`:''}</div><button class="pbtn" data-play="podcasts:${i}" aria-label="Play ${esc(p.title)}">${IC.play}</button></div>`).join('') : soon(IC.mic,'The GLC 2027 podcast series','Conversations with logistics leaders, recorded live at the Kigali Convention Centre.')}
         </section>
         <section class="h-sec" id="sec-magazine"><div class="h-sec-h"><div><div class="k">Read</div><h2>${esc(ev.host||'')} Magazine</h2></div><span class="n">${M.magazine.length?M.magazine.length+' issues':''}</span></div>
           ${M.magazine.length ? `<div class="mag">${M.magazine.map((m,i)=>`<div><div class="cv" style="background-image:url('${esc(thumbOf(m,600))}')"></div><h3>${esc(m.title)}</h3><div class="acts"><button data-play="magazine:${i}">Read</button><a href="${esc(dDown(m.driveId))}" target="_blank" rel="noopener">Download</a></div></div>`).join('')}</div>` : soon(IC.book,'Magazine issues','Read or download FEAFFA magazine issues here.')}
+        </section>
+        <section class="h-sec" id="sec-videos"><div class="h-sec-h"><div><div class="k">Watch in full</div><h2>Event sessions</h2></div><span class="n">${M.sessionVideos.length||''}</span></div>
+          ${vidByDay.length ? vidByDay.map(g=>`<div class="day-h" style="margin:8px 0 12px"><h2>${esc(g.d.label||('Day '+(g.i+1)))}</h2><span class="date">${esc(fmtDate(g.d.date))}</span></div><div class="h-grid" style="margin-bottom:26px">${g.items.map(x=>vCard(x.m,x.j,'sessionVideos')).join('')}</div>`).join('') : soon(IC.vid,'Full session recordings','Every plenary and breakout will be recorded and posted here, organised by day.')}
+        </section>
+        <section class="h-sec" id="sec-highlights"><div class="h-sec-h"><div><div class="k">Watch</div><h2>Highlights</h2></div><span class="n">${M.highlights.length||''}</span></div>
+          ${M.highlights.length ? `<div class="h-grid">${M.highlights.map((m,i)=>vCard(m,i,'highlights')).join('')}</div>` : soon(IC.vid,'Highlight films are coming','Daily recaps and the official GLC 2027 highlight film will be published here during and after the convention.')}
         </section>
         <section class="h-sec" id="sec-photos"><div class="h-sec-h"><div><div class="k">See</div><h2>Photos</h2></div><span class="n">${M.photos.length||''}</span></div>
           ${M.photos.length ? `<div class="ph-grid">${M.photos.map((p,i)=>`<button data-play="photos:${i}" style="background-image:url('${esc(thumbOf(p,400))}')" aria-label="${esc(p.title||'Photo')}"></button>`).join('')}</div>` : soon(IC.cam,'Photo galleries','Day-by-day galleries from the convention floor, stage and networking sessions.')}
