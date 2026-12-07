@@ -153,6 +153,9 @@ footer a{color:var(--grey);text-decoration:none}
 .hub .wordmark span{color:var(--sun)}
 .h-hero{background:var(--navy);color:#fff;padding:56px 0 40px;position:relative;overflow:hidden}
 .h-hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.h-logo{display:block;width:100%;max-width:440px;height:auto;margin:0 0 22px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.h-hero .h-eyebrow+.sr+p.tag{margin-top:16px}
 .h-eyebrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:10px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600;color:#AFC0FF}
 .h-eyebrow b{background:var(--sun);color:var(--navy);padding:4px 9px;letter-spacing:1.6px}
 .h-hero h1{font-family:Inter,system-ui,sans-serif;font-weight:700;color:#fff;font-size:clamp(34px,5.2vw,58px);line-height:1.02;letter-spacing:-1px;margin:18px 0 16px}
@@ -378,7 +381,7 @@ footer a{color:var(--grey);text-decoration:none}
     const M = { highlights: media.highlights||[], sessionVideos: media.sessionVideos||[], podcasts: media.podcasts||[], magazine: media.magazine||[], photos: media.photos||[] };
     const feat = media.featured || M.highlights[0] || null;
     const days = (prog.days||[]).length;
-    const wm = ev.logo ? `<img src="${esc(ev.logo)}" alt="${esc(ev.name)}" style="max-width:340px;width:100%;display:block;margin-bottom:18px">` : '';
+    const wm = ev.logo ? `<img class="h-logo" src="${esc(ev.logo)}" alt="${esc(ev.name)}${ev.edition?' · '+esc(ev.edition):''}">` : '';
     const secs = [
       ['podcasts','Podcasts'],['magazine','Magazine'],['videos','Event sessions'],['highlights','Highlights'],['photos','Photos'],['programme','Programme & transcripts']
     ];
@@ -388,8 +391,8 @@ footer a{color:var(--grey);text-decoration:none}
       <section class="h-hero"><div class="wrap">
         <div>
           ${wm}
-          <div class="h-eyebrow">${ev.edition?`<b>${esc(ev.edition)}</b>`:''}${ev.host?`<span>Hosted by ${esc(ev.host)}</span>`:''}</div>
-          <h1>${esc(ev.name.replace(/\s*\d{4}$/,''))}<span>${esc((ev.name.match(/\d{4}$/)||[''])[0])}</span></h1>
+          <div class="h-eyebrow">${(ev.edition && !ev.logo)?`<b>${esc(ev.edition)}</b>`:''}${ev.host?`<span>Hosted by ${esc(ev.host)}</span>`:''}</div>
+          <h1${ev.logo?' class="sr"':''}>${esc(ev.name.replace(/\s*\d{4}$/,''))}<span>${esc((ev.name.match(/\d{4}$/)||[''])[0])}</span></h1>
           ${ev.tagline?`<p class="tag">${esc(ev.tagline)}</p>`:''}
           <div class="h-facts">
             <div><b>${esc(fmtDate(ev.startDate,{day:'numeric'}))} to ${esc(fmtDate(ev.endDate,{day:'numeric',month:'short'}))}</b><span>${esc(fmtDate(ev.endDate,{year:'numeric'}))}</span></div>
