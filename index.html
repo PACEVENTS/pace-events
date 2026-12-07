@@ -147,6 +147,89 @@ footer a{color:var(--grey);text-decoration:none}
 .modal .close{margin-top:18px;background:none;border:0;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--grey);cursor:pointer}
 .loading{padding:80px 0;text-align:center;color:var(--grey)}
 
+/* ---------- Hub layout (multi-media event page) ---------- */
+.hub{--navy:#07164F;--navy-2:#0B1F66;--blue:#2259E6;--blue-d:#1534A0;--sun:#FFC800;background:#F5F6FA}
+.hub .pacebar{background:var(--navy)}
+.hub .wordmark span{color:var(--sun)}
+.h-hero{background:var(--navy);color:#fff;padding:56px 0 40px;position:relative;overflow:hidden}
+.h-hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.h-eyebrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:10px;letter-spacing:2.4px;text-transform:uppercase;font-weight:600;color:#AFC0FF}
+.h-eyebrow b{background:var(--sun);color:var(--navy);padding:4px 9px;letter-spacing:1.6px}
+.h-hero h1{font-family:Inter,system-ui,sans-serif;font-weight:700;color:#fff;font-size:clamp(34px,5.2vw,58px);line-height:1.02;letter-spacing:-1px;margin:18px 0 16px}
+.h-hero h1 span{display:block;color:var(--sun)}
+.h-hero p.tag{color:#C9D3F5;font-size:17px;max-width:460px;margin:0 0 26px}
+.h-facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:26px}
+.h-facts div{padding:14px 22px 14px 0;margin-right:22px;border-right:1px solid rgba(255,255,255,.14)}
+.h-facts div:last-child{border-right:0;margin-right:0}
+.h-facts b{display:block;font-size:20px;color:#fff;font-weight:700}
+.h-facts span{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#8FA2E6}
+.h-ctas{display:flex;gap:10px;flex-wrap:wrap}
+.h-btn{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--navy);border:0;padding:13px 20px;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.h-btn.ghost{background:transparent;color:#fff;outline:1px solid rgba(255,255,255,.35)}
+.h-btn:hover{filter:brightness(1.06)}
+.h-feature{position:relative;display:block;aspect-ratio:16/9;background:var(--navy-2) center/cover no-repeat;border:0;padding:0;cursor:pointer;width:100%;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.h-feature .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:linear-gradient(transparent,rgba(7,22,79,.92));color:#fff;text-align:left;font-size:13px}
+.h-feature .cap b{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sun);margin-bottom:4px}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%!important;background:var(--sun);display:flex;align-items:center;justify-content:center;color:var(--navy)}
+.h-band{height:64px;background:var(--navy) center/cover repeat-x}
+.h-nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #E3E6F0}
+.h-nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.h-nav a{flex:none;padding:16px 14px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600;color:#5A6288;text-decoration:none;border-bottom:3px solid transparent}
+.h-nav a:hover,.h-nav a.on{color:var(--navy);border-bottom-color:var(--sun)}
+.h-sec{padding:52px 0 8px;scroll-margin-top:56px}
+.h-sec-h{display:flex;align-items:flex-end;gap:16px;margin-bottom:22px;border-bottom:2px solid var(--navy);padding-bottom:12px}
+.h-sec-h h2{font-family:Inter,system-ui,sans-serif;font-weight:700;color:var(--navy);font-size:26px;letter-spacing:-.4px}
+.h-sec-h .k{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:6px}
+.h-sec-h .n{margin-left:auto;font-size:12px;color:#7A82A6}
+.h-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #E3E6F0;text-decoration:none;color:inherit;display:flex;flex-direction:column;cursor:pointer;padding:0;text-align:left;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 28px -16px rgba(7,22,79,.45)}
+.card .th{position:relative;aspect-ratio:16/9;background:var(--navy-2) center/cover no-repeat}
+.card .th .play{width:44px;height:44px}
+.card .th .dur{position:absolute;right:8px;bottom:8px;background:rgba(7,22,79,.88);color:#fff;font-size:11px;padding:2px 7px}
+.card .cb{padding:14px 16px 16px}
+.card .cb .k{font-size:9.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);font-weight:700}
+.card .cb h3{font-family:Inter,system-ui,sans-serif;font-size:15.5px;font-weight:600;color:var(--navy);line-height:1.35;margin-top:6px}
+.ep{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid #E3E6F0;padding:16px 20px;margin-bottom:10px}
+.ep .no{font-size:26px;font-weight:700;color:#C9D0E8;font-variant-numeric:tabular-nums}
+.ep h3{font-family:Inter,system-ui,sans-serif;font-size:16px;font-weight:600;color:var(--navy)}
+.ep p{margin:4px 0 0;font-size:13px;color:#5A6288}
+.ep .pbtn{width:46px;height:46px;border-radius:50%!important;border:0;background:var(--navy);color:var(--sun);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.mag{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px}
+.mag .cv{aspect-ratio:3/4;background:var(--navy) center/cover no-repeat;border:1px solid #E3E6F0;box-shadow:0 18px 30px -20px rgba(7,22,79,.6)}
+.mag h3{font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;color:var(--navy);margin:12px 0 8px}
+.mag .acts{display:flex;gap:8px}
+.mag .acts a,.mag .acts button{flex:1;text-align:center;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;padding:10px 0;text-decoration:none;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.mag .acts button{background:var(--navy);color:#fff}
+.ph-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.ph-grid button{aspect-ratio:1;border:0;padding:0;background:#DDE2F2 center/cover no-repeat;cursor:pointer}
+.soon{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:#fff;border:1px dashed #B9C3E6;padding:26px 28px}
+.soon .ic{width:56px;height:56px;background:var(--navy);color:var(--sun);display:flex;align-items:center;justify-content:center}
+.soon h3{font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;color:var(--navy)}
+.soon p{margin:4px 0 0;color:#5A6288;font-size:14px}
+.hub .day-h h2{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:20px}
+.hub .sess:hover{background:#FBFCFF}
+.hub .room{color:var(--navy)}
+.hub footer{border-top:0;background:var(--navy);color:#8FA2E6;margin-top:64px}
+.hub footer b{color:#fff}
+.hub footer a{color:#8FA2E6}
+.player{position:fixed;inset:0;background:rgba(7,22,79,.88);display:none;align-items:center;justify-content:center;padding:20px;z-index:20}
+.player.on{display:flex}
+.player .pb{width:min(1000px,100%);background:#000}
+.player .pb.doc{height:86vh;background:#fff}
+.player .pb.aud{width:min(560px,100%);background:#fff}
+.player iframe{display:block;width:100%;border:0}
+.player img{display:block;max-width:100%;max-height:84vh;margin:0 auto}
+.player .ph{display:flex;align-items:center;gap:12px;background:var(--navy,#07164F);color:#fff;padding:10px 14px;font-size:13px}
+.player .ph b{flex:1;font-weight:600}
+.player .ph a,.player .ph button{color:#FFC800;background:none;border:0;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700;cursor:pointer;text-decoration:none}
+@media (max-width:820px){
+  .h-hero .wrap{grid-template-columns:1fr;gap:28px}
+  .ep{grid-template-columns:36px 1fr auto;padding:14px}
+  .ep .no{font-size:18px}
+  .soon{grid-template-columns:1fr}
+}
+
 @media (max-width:640px){
   .toolbar{grid-template-columns:1fr}
   .ev-head .wrap{flex-wrap:wrap}
@@ -172,6 +255,8 @@ footer a{color:var(--grey);text-decoration:none}
     <button class="close" id="closeShare">Close</button>
   </div>
 </div>
+
+<div class="player" id="player" role="dialog" aria-modal="true"><div class="pb" id="playerBox"></div></div>
 
 <script>
 (function(){
@@ -240,6 +325,7 @@ footer a{color:var(--grey);text-decoration:none}
     if (!ev) return;
     setAccent(ev.accent, ev.ink);
     document.title = ev.name;
+    if (ev.layout === 'hub') return renderHub(ev, slug);
     app.innerHTML = paceBar() + '<div class="loading">Loading programme…</div>';
     let prog;
     try { prog = await getJSON(`data/${slug}/program.json`); } catch(e){ return notFound('This programme could not be loaded.'); }
@@ -265,6 +351,119 @@ footer a{color:var(--grey);text-decoration:none}
     document.getElementById('shareBtn').addEventListener('click', ()=>openShare(ev));
     draw();
   }
+  /* ---------- Hub layout: media-rich event page (videos, podcasts, magazine, photos, transcripts) ---------- */
+  const IC = {
+    play:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+    mic:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+    vid:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="12"/><path d="m16 10 5-3v10l-5-3"/></svg>',
+    book:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg>',
+    cam:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h4l2-3h4l2 3h4v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',
+    doc:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>'
+  };
+  // Drive helpers: files must be shared "anyone with the link"
+  const dPrev = id => `https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`;
+  const dThumb = (id, w) => `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w${w||800}`;
+  const dDown = id => `https://drive.google.com/uc?export=download&id=${encodeURIComponent(id)}`;
+  const thumbOf = (m, w) => m.thumb || (m.thumbId ? dThumb(m.thumbId, w) : (m.driveId ? dThumb(m.driveId, w) : ''));
+  const soon = (icon, title, text) => `<div class="soon"><div class="ic">${icon}</div><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></div>`;
+  const vCard = (m, i, k) => `<button class="card" data-play="${k}:${i}"><div class="th" style="background-image:url('${esc(thumbOf(m))}')"><span class="play">${IC.play}</span>${m.duration?`<span class="dur">${esc(m.duration)}</span>`:''}</div><div class="cb"><div class="k">${esc(m.label||'')}</div><h3>${esc(m.title)}</h3></div></button>`;
+
+  async function renderHub(ev, slug){
+    app.innerHTML = '<div class="loading">Loading…</div>';
+    let prog = {days:[],sessions:[]}, media = {};
+    try { prog = await getJSON(`data/${slug}/program.json`); } catch(_){}
+    try { media = await getJSON(`data/${slug}/media.json`); } catch(_){}
+    if (currentRoute().view !== 'event' || currentRoute().slug !== slug) return;
+    document.body.classList.add('hub');
+    const M = { highlights: media.highlights||[], sessionVideos: media.sessionVideos||[], podcasts: media.podcasts||[], magazine: media.magazine||[], photos: media.photos||[] };
+    const feat = media.featured || M.highlights[0] || null;
+    const days = (prog.days||[]).length;
+    const wm = ev.logo ? `<img src="${esc(ev.logo)}" alt="${esc(ev.name)}" style="max-width:340px;width:100%;display:block;margin-bottom:18px">` : '';
+    const secs = [
+      ['highlights','Highlights'],['videos','Session videos'],['podcasts','Podcasts'],['magazine','Magazine'],['photos','Photos'],['programme','Programme & transcripts']
+    ];
+    const vidByDay = (prog.days||[]).map((d,i)=>({d, i, items:M.sessionVideos.map((m,j)=>({m,j})).filter(x=>x.m.day===d.date)})).filter(g=>g.items.length);
+
+    app.innerHTML = paceBar() + `
+      <section class="h-hero"><div class="wrap">
+        <div>
+          ${wm}
+          <div class="h-eyebrow">${ev.edition?`<b>${esc(ev.edition)}</b>`:''}${ev.host?`<span>Hosted by ${esc(ev.host)}</span>`:''}</div>
+          <h1>${esc(ev.name.replace(/\s*\d{4}$/,''))}<span>${esc((ev.name.match(/\d{4}$/)||[''])[0])}</span></h1>
+          ${ev.tagline?`<p class="tag">${esc(ev.tagline)}</p>`:''}
+          <div class="h-facts">
+            <div><b>${esc(fmtDate(ev.startDate,{day:'numeric'}))} to ${esc(fmtDate(ev.endDate,{day:'numeric',month:'short'}))}</b><span>${esc(fmtDate(ev.endDate,{year:'numeric'}))}</span></div>
+            ${days?`<div><b>${days}</b><span>Days</span></div>`:''}
+            ${ev.delegates?`<div><b>${esc(ev.delegates)}</b><span>Delegates</span></div>`:''}
+            ${ev.venue?`<div><b>${esc(ev.venue.split(',')[0])}</b><span>${esc((ev.venue.split(',')[1]||'').trim()||'Venue')}</span></div>`:''}
+          </div>
+          <div class="h-ctas"><a class="h-btn" href="#" data-jump="highlights">${IC.play} Watch &amp; listen</a><button class="h-btn ghost" id="shareBtn">Share · QR code</button></div>
+        </div>
+        <button class="h-feature" ${feat?`data-play="feat:0"`:'data-jump="highlights"'} style="background-image:url('${esc(feat ? thumbOf(feat,1280) : (ev.heroImage||''))}')">
+          ${feat?`<span class="play">${IC.play}</span>`:''}
+          <span class="cap"><b>${feat?'Featured':'Coming in August 2027'}</b>${esc(feat ? feat.title : 'Highlights, session videos and podcasts will appear here as the convention unfolds.')}</span>
+        </button>
+      </div></section>
+      ${ev.band?`<div class="h-band" style="background-image:url('${esc(ev.band)}')"></div>`:''}
+      <nav class="h-nav"><div class="wrap">${secs.map(([id,t])=>`<a href="#" data-jump="${id}">${esc(t)}</a>`).join('')}</div></nav>
+      <div class="wrap">
+        <section class="h-sec" id="sec-highlights"><div class="h-sec-h"><div><div class="k">Watch</div><h2>Highlights</h2></div><span class="n">${M.highlights.length||''}</span></div>
+          ${M.highlights.length ? `<div class="h-grid">${M.highlights.map((m,i)=>vCard(m,i,'highlights')).join('')}</div>` : soon(IC.vid,'Highlight films are coming','Daily recaps and the official GLC 2027 highlight film will be published here during and after the convention.')}
+        </section>
+        <section class="h-sec" id="sec-videos"><div class="h-sec-h"><div><div class="k">Watch in full</div><h2>Session videos</h2></div><span class="n">${M.sessionVideos.length||''}</span></div>
+          ${vidByDay.length ? vidByDay.map(g=>`<div class="day-h" style="margin:8px 0 12px"><h2>${esc(g.d.label||('Day '+(g.i+1)))}</h2><span class="date">${esc(fmtDate(g.d.date))}</span></div><div class="h-grid" style="margin-bottom:26px">${g.items.map(x=>vCard(x.m,x.j,'sessionVideos')).join('')}</div>`).join('') : soon(IC.vid,'Full session recordings','Every plenary and breakout will be recorded and posted here, organised by day.')}
+        </section>
+        <section class="h-sec" id="sec-podcasts"><div class="h-sec-h"><div><div class="k">Listen</div><h2>Podcasts</h2></div><span class="n">${M.podcasts.length?M.podcasts.length+' episodes':''}</span></div>
+          ${M.podcasts.length ? M.podcasts.map((p,i)=>`<div class="ep"><div class="no">${String(i+1).padStart(2,'0')}</div><div><h3>${esc(p.title)}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}${p.duration?`<p>${esc(p.duration)}</p>`:''}</div><button class="pbtn" data-play="podcasts:${i}" aria-label="Play ${esc(p.title)}">${IC.play}</button></div>`).join('') : soon(IC.mic,'The GLC 2027 podcast series','Conversations with logistics leaders, recorded live at the Kigali Convention Centre.')}
+        </section>
+        <section class="h-sec" id="sec-magazine"><div class="h-sec-h"><div><div class="k">Read</div><h2>${esc(ev.host||'')} Magazine</h2></div><span class="n">${M.magazine.length?M.magazine.length+' issues':''}</span></div>
+          ${M.magazine.length ? `<div class="mag">${M.magazine.map((m,i)=>`<div><div class="cv" style="background-image:url('${esc(thumbOf(m,600))}')"></div><h3>${esc(m.title)}</h3><div class="acts"><button data-play="magazine:${i}">Read</button><a href="${esc(dDown(m.driveId))}" target="_blank" rel="noopener">Download</a></div></div>`).join('')}</div>` : soon(IC.book,'Magazine issues','Read or download FEAFFA magazine issues here.')}
+        </section>
+        <section class="h-sec" id="sec-photos"><div class="h-sec-h"><div><div class="k">See</div><h2>Photos</h2></div><span class="n">${M.photos.length||''}</span></div>
+          ${M.photos.length ? `<div class="ph-grid">${M.photos.map((p,i)=>`<button data-play="photos:${i}" style="background-image:url('${esc(thumbOf(p,400))}')" aria-label="${esc(p.title||'Photo')}"></button>`).join('')}</div>` : soon(IC.cam,'Photo galleries','Day-by-day galleries from the convention floor, stage and networking sessions.')}
+        </section>
+        <section class="h-sec" id="sec-programme"><div class="h-sec-h"><div><div class="k">Programme</div><h2>Sessions &amp; transcripts</h2></div><span class="n">${esc(prog.timezoneLabel||'')}</span></div>
+          ${(prog.sessions||[]).length ? `<div class="toolbar" style="margin-top:0"><label class="field">${searchIcon}<input id="q" type="search" placeholder="Search sessions or speakers" aria-label="Search sessions"></label><label class="field"><select id="room" aria-label="Filter by room"><option value="">All rooms</option>${[...new Set(prog.sessions.map(s=>s.room).filter(Boolean))].map(r=>`<option>${esc(r)}</option>`).join('')}</select></label></div><div id="agenda"></div>` : soon(IC.doc,'Programme to be announced','The full GLC 2027 agenda, with a searchable transcript for every session, will be published here.')}
+        </section>
+      </div>` + footer();
+    window.scrollTo(0,0);
+
+    const pick = key => { const [k,i] = key.split(':'); return k==='feat' ? ['highlights', feat] : [k, M[k][+i]]; };
+    app.addEventListener('click', hubClick);
+    function hubClick(e){
+      if (!document.body.classList.contains('hub')) return app.removeEventListener('click', hubClick);
+      const j = e.target.closest('[data-jump]');
+      if (j){ e.preventDefault(); const el = document.getElementById('sec-'+j.dataset.jump); if (el) el.scrollIntoView({behavior:'smooth'}); return; }
+      const p = e.target.closest('[data-play]');
+      if (p){ const [k,m] = pick(p.dataset.play); if (m) openPlayer(k, m); }
+    }
+    document.getElementById('shareBtn').addEventListener('click', ()=>openShare(ev));
+    if ((prog.sessions||[]).length){
+      const draw = () => drawAgenda(ev, prog);
+      document.getElementById('q').addEventListener('input', e=>{agendaState.q=e.target.value; draw();});
+      document.getElementById('room').addEventListener('change', e=>{agendaState.room=e.target.value; draw();});
+      draw();
+    }
+    // highlight the nav tab for the section in view
+    const links = [...document.querySelectorAll('.h-nav a')];
+    const io = new IntersectionObserver(es=>es.forEach(x=>{ if (x.isIntersecting) links.forEach(a=>a.classList.toggle('on', 'sec-'+a.dataset.jump===x.target.id)); }), {rootMargin:'-40% 0px -55% 0px'});
+    document.querySelectorAll('.h-sec').forEach(s=>io.observe(s));
+  }
+
+  const player = document.getElementById('player'), playerBox = document.getElementById('playerBox');
+  function openPlayer(kind, m){
+    const head = (extra) => `<div class="ph"><b>${esc(m.title||'')}</b>${extra||''}<button id="pclose">Close</button></div>`;
+    if (kind==='photos'){ playerBox.className='pb'; playerBox.innerHTML = head(`<a href="${esc(dDown(m.driveId))}" target="_blank" rel="noopener">Download</a>`) + `<img src="${esc(dThumb(m.driveId,1800))}" alt="${esc(m.title||'')}">`; }
+    else if (kind==='magazine'){ playerBox.className='pb doc'; playerBox.innerHTML = head(`<a href="${esc(dDown(m.driveId))}" target="_blank" rel="noopener">Download</a>`) + `<iframe src="${esc(dPrev(m.driveId))}" style="height:calc(86vh - 40px)" allow="autoplay"></iframe>`; }
+    else if (kind==='podcasts'){ playerBox.className='pb aud'; playerBox.innerHTML = head() + `<iframe src="${esc(dPrev(m.driveId))}" style="height:120px" allow="autoplay"></iframe>`; }
+    else { playerBox.className='pb'; playerBox.innerHTML = head() + `<iframe src="${esc(dPrev(m.driveId))}" style="aspect-ratio:16/9;height:auto" allow="autoplay; fullscreen" allowfullscreen></iframe>`; }
+    player.classList.add('on');
+    document.getElementById('pclose').onclick = closePlayer;
+  }
+  function closePlayer(){ player.classList.remove('on'); playerBox.innerHTML=''; }
+  player.addEventListener('click', e=>{ if (e.target===player) closePlayer(); });
+  document.addEventListener('keydown', e=>{ if (e.key==='Escape') closePlayer(); });
+
   function dl(ev){
     const d = ev.downloads || []; if (!d.length) return '';
     const [main, ...rest] = d;
@@ -408,6 +607,8 @@ footer a{color:var(--grey);text-decoration:none}
   function notFound(msg){ setAccent(); document.title = 'Pace Events'; app.innerHTML = paceBar() + `<div class="wrap"><div class="empty">${esc(msg||'Event not found.')}</div></div>` + footer(); }
   function route(){
     modal.classList.remove('on');
+    closePlayer();
+    document.body.classList.remove('hub');
     const r = currentRoute();
     if (r.view==='event') { agendaState = {q:'',room:''}; return renderEvent(r.slug); }
     if (r.view==='session') return renderSession(r.slug, r.id);

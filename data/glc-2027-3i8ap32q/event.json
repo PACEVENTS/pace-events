@@ -1,0 +1,18 @@
+{
+  "slug": "glc-2027-3i8ap32q",
+  "layout": "hub",
+  "name": "Global Logistics Convention 2027",
+  "short": "GLC 2027",
+  "edition": "8th Edition",
+  "host": "FEAFFA",
+  "tagline": "Three days, 500 delegates and every conversation, captured.",
+  "delegates": 500,
+  "startDate": "2027-08-18",
+  "endDate": "2027-08-20",
+  "venue": "Kigali Convention Centre, Kigali",
+  "accent": "#FFC800",
+  "ink": "#07164F",
+  "band": "assets/glc-2027-band.jpg",
+  "heroImage": "assets/glc-2027-stage.jpg",
+  "driveFolder": "1mRahHXUHJBjDztvVCxCQ0Jv9e7vi0fms"
+}

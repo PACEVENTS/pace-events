@@ -1,0 +1,9 @@
+{
+  "timezoneLabel": "Kigali time (CAT, UTC+2)",
+  "days": [
+    {"date": "2027-08-18", "label": "Day 1"},
+    {"date": "2027-08-19", "label": "Day 2"},
+    {"date": "2027-08-20", "label": "Day 3"}
+  ],
+  "sessions": []
+}
